@@ -43,4 +43,6 @@ Venho praticando com projetos acadêmicos e pessoais: API REST em Java com Sprin
 - 🛒 **[CRUD de Produtos](https://github.com/raissonlucio09/CRUD-completo)** — CRUD completo em PHP com MVC e MySQL
 - 📚 **[Biblioteca Java](https://github.com/raissonlucio09/Java-biblioteca)** — os quatro pilares da POO em Java
 
+- 📊 **[Planilha Python](https://github.com/raissonlucio09/Planilha-Python)** — automatizador de planilhas de vendas em Python com pandas e openpyxl
+
 🌍 Inglês intermediário/avançado · 📍 São Paulo – SP
