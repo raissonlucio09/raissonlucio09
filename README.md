@@ -15,7 +15,7 @@ Venho praticando com projetos acadêmicos e pessoais: API REST em Java com Sprin
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=raissonlucio09&show_icons=true&hide_border=true&locale=pt-br&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=161b22" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raissonlucio09&layout=compact&hide_border=true&locale=pt-br&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=161b22" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raissonlucio09&layout=compact&langs_count=10&hide_border=true&locale=pt-br&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&bg_color=161b22" alt="Linguagens mais usadas" />
 </div>
 
 ## Back-end
