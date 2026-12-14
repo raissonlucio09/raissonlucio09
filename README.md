@@ -4,8 +4,9 @@
 
 # Eae, de boa? 👋
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:lucioraisson09@gmail.com)
+[![Gmail](https://img.shields.io/badge/Lucioraisson09@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Lucioraisson09@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raisson-l%C3%BAcio-5b37963aa)
+[![Instagram](https://img.shields.io/badge/@rzin7ofc_-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/rzin7ofc_/)
 ![Visitas](https://komarev.com/ghpvc/?username=raissonlucio09&label=visitas&color=0e75b6&style=flat)
 
 Meu nome é **Raisson Lúcio**, sou estudante de **Análise e Desenvolvimento de Sistemas** na Uninove (2º semestre, conclusão prevista para julho de 2028) e estou em busca da minha primeira oportunidade de **estágio em desenvolvimento**.
