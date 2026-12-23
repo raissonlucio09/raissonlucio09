@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/raissonlucio09/raissonlucio09/output/github-contribution-grid-snake-dark.svg" alt="Cobrinha comendo as contribuições" />
 </div>
 
-# Eae, de boa? 👋
+# Eae, de boa? 
 
 [![Gmail](https://img.shields.io/badge/Lucioraisson09@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Lucioraisson09@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raisson-l%C3%BAcio-5b37963aa)
@@ -38,11 +38,11 @@ Venho praticando com projetos acadêmicos e pessoais: API REST em Java com Sprin
 
 ## Projetos em destaque
 
-- 🚚 **[VeloCargo](https://github.com/raissonlucio09/VeloCargo)** — sistema de logística em PHP orientado a objetos (atividade final do 2º semestre)
-- 📦 **[Estoque API](https://github.com/raissonlucio09/estoque-api)** — API REST de controle de estoque em Java com Spring Boot e MySQL
-- 🛒 **[CRUD de Produtos](https://github.com/raissonlucio09/CRUD-completo)** — CRUD completo em PHP com MVC e MySQL
-- 📚 **[Biblioteca Java](https://github.com/raissonlucio09/Java-biblioteca)** — os quatro pilares da POO em Java
+ **[VeloCargo](https://github.com/raissonlucio09/VeloCargo)** — sistema de logística em PHP orientado a objetos (atividade final do 2º semestre)
+ **[Estoque API](https://github.com/raissonlucio09/estoque-api)** — API REST de controle de estoque em Java com Spring Boot e MySQL
+ **[CRUD de Produtos](https://github.com/raissonlucio09/CRUD-completo)** — CRUD completo em PHP com MVC e MySQL
+**[Biblioteca Java](https://github.com/raissonlucio09/Java-biblioteca)** — os quatro pilares da POO em Java
 
-- 📊 **[Planilha Python](https://github.com/raissonlucio09/Planilha-Python)** — automatizador de planilhas de vendas em Python com pandas e openpyxl
+**[Planilha Python](https://github.com/raissonlucio09/Planilha-Python)** — automatizador de planilhas de vendas em Python com pandas e openpyxl
 
-🌍 Inglês intermediário/avançado · 📍 São Paulo – SP
+ Inglês intermediário/avançado ·  São Paulo – SP
